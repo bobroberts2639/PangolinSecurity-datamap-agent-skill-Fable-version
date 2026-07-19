@@ -1,0 +1,19 @@
+{
+  "skill_name": "datamap-builder",
+  "evals": [
+    {
+      "id": 0,
+      "eval_name": "support-tickets-interactive-map",
+      "prompt": "hey, i've got a csv of ~350 product support tickets (columns: ticket_text, product, priority, created_year, link). can you build me one of those interactive datamaps of it? dark mode please, hover should show product and priority, and clicking a point should open the ticket link. i want labeled clusters i can zoom into. deliver the interactive html plus a preview png.",
+      "expected_output": "Interactive HTML datamap (dark mode) with hierarchically labeled clusters, hover showing product/priority, click-through to ticket links, plus a static preview PNG. Cluster labels should reflect actual ticket themes (billing, login, mobile app, API, shipping), not keyword soup.",
+      "files": ["inputs/tickets.csv"]
+    },
+    {
+      "id": 1,
+      "eval_name": "research-abstracts-hierarchical-labels",
+      "prompt": "Map my research abstracts dataset (csv with columns 'abstract', 'field', 'year'). I want a semantic datamap with hierarchical cluster labels — broad themes when zoomed out, more specific subtopics as you zoom in. Color by field if you can. Save the interactive map and a preview image.",
+      "expected_output": "Interactive HTML datamap with at least 2 label layers (coarse themes + finer subtopics), points colored by field, plus preview PNG. Coarse labels should match the 5 research fields; fine labels should be more specific than their parents.",
+      "files": ["inputs/abstracts.csv"]
+    }
+  ]
+}

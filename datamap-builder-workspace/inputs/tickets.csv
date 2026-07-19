@@ -1,0 +1,351 @@
+ticket_text,product,priority,created_year,link
+code rejected repeatedly factor two sso login loops,Accounts,low,2023,https://support.example.com/ticket/10077
+reset never arrives email password account locked after,Accounts,medium,2022,https://support.example.com/ticket/10076
+password email arrives never reset account locked after,Accounts,medium,2022,https://support.example.com/ticket/10136
+after locked failed attempts account session expires every,Accounts,low,2023,https://support.example.com/ticket/10102
+locked failed attempts after account session expires every,Accounts,high,2022,https://support.example.com/ticket/10126
+cellular to upload fail photos on widget shows stale,Mobile,medium,2023,https://support.example.com/ticket/10202
+subscription at tier price wrong renewed tax added incorrectly,Billing,high,2025,https://support.example.com/ticket/10009
+resets mode dark on every launch battery drain since,Mobile,high,2023,https://support.example.com/ticket/10167
+rejected code two repeatedly factor sso login loops,Accounts,low,2023,https://support.example.com/ticket/10137
+android push working notifications stopped dark mode resets,Mobile,low,2025,https://support.example.com/ticket/10189
+renewed subscription wrong at tier price tax added incorrectly,Billing,high,2025,https://support.example.com/ticket/10039
+after on app crashes update startup photos fail to,Mobile,low,2022,https://support.example.com/ticket/10146
+box damaged broken items inside package marked delivered,Orders,high,2023,https://support.example.com/ticket/10332
+fields error on type throws null sdk webhook deliveries delayed,API,medium,2021,https://support.example.com/ticket/10275
+number recognized not carrier tracking wrong item shipped,Orders,high,2023,https://support.example.com/ticket/10347
+missing delivered package but marked order stuck in,Orders,high,2022,https://support.example.com/ticket/10286
+shipped item need wrong exchange customs fee charged,Orders,medium,2024,https://support.example.com/ticket/10343
+limit despite errors low rate usage api key rotation,API,low,2021,https://support.example.com/ticket/10270
+page sso to loops signin login back cannot change primary,Accounts,medium,2022,https://support.example.com/ticket/10091
+hours delayed by deliveries webhook pagination cursor returns,API,medium,2024,https://support.example.com/ticket/10223
+attempts after locked account failed session expires every,Accounts,medium,2024,https://support.example.com/ticket/10078
+app on update crashes after startup photos fail to,Mobile,medium,2021,https://support.example.com/ticket/10140
+limit errors low usage rate despite api key rotation,API,low,2024,https://support.example.com/ticket/10258
+wrong at renewed price subscription tier tax added incorrectly,Billing,low,2023,https://support.example.com/ticket/10057
+change primary address cannot email two factor code,Accounts,high,2024,https://support.example.com/ticket/10123
+reset password email never arrives account locked after,Accounts,high,2021,https://support.example.com/ticket/10100
+on homescreen stale data widget shows app crashes on,Mobile,high,2025,https://support.example.com/ticket/10144
+sdk error fields on null throws type webhook deliveries delayed,API,low,2024,https://support.example.com/ticket/10263
+primary cannot address email change two factor code,Accounts,low,2023,https://support.example.com/ticket/10087
+two rejected factor code repeatedly sso login loops,Accounts,medium,2024,https://support.example.com/ticket/10113
+marked but package delivered missing order stuck in,Orders,medium,2024,https://support.example.com/ticket/10298
+weeks refund still two processed not after subscription renewed at,Billing,low,2024,https://support.example.com/ticket/10043
+address cannot primary change email two factor code,Accounts,low,2025,https://support.example.com/ticket/10129
+battery latest version drain since push notifications stopped,Mobile,low,2025,https://support.example.com/ticket/10199
+added eu tax for customer incorrectly refund still not,Billing,high,2024,https://support.example.com/ticket/10053
+reset password email arrives never account locked after,Accounts,high,2021,https://support.example.com/ticket/10130
+endpoint export bulk timeout on rate limit errors,API,low,2023,https://support.example.com/ticket/10262
+fail cellular upload on photos to widget shows stale,Mobile,low,2024,https://support.example.com/ticket/10178
+cursor pagination returns duplicates sdk throws type,API,high,2021,https://support.example.com/ticket/10255
+after attempts failed locked account session expires every,Accounts,medium,2025,https://support.example.com/ticket/10114
+after account attempts locked failed session expires every,Accounts,high,2025,https://support.example.com/ticket/10084
+stale on shows widget data homescreen app crashes on,Mobile,high,2022,https://support.example.com/ticket/10156
+five days processing order in stuck damaged box items,Orders,medium,2023,https://support.example.com/ticket/10282
+integrations key api broke rotation timeout on bulk,API,high,2021,https://support.example.com/ticket/10230
+credit card file on update cannot promo code not,Billing,high,2022,https://support.example.com/ticket/10056
+but missing marked delivered package order stuck in,Orders,low,2021,https://support.example.com/ticket/10340
+damaged broken inside items box package marked delivered,Orders,high,2021,https://support.example.com/ticket/10290
+factor code rejected repeatedly two sso login loops,Accounts,high,2024,https://support.example.com/ticket/10083
+sso page to back login signin loops cannot change primary,Accounts,medium,2022,https://support.example.com/ticket/10121
+rejected repeatedly two factor code sso login loops,Accounts,low,2021,https://support.example.com/ticket/10095
+minutes every session expires few password reset email,Accounts,high,2022,https://support.example.com/ticket/10116
+primary address email cannot change two factor code,Accounts,high,2021,https://support.example.com/ticket/10135
+attempts failed locked account after session expires every,Accounts,medium,2024,https://support.example.com/ticket/10138
+checkout code not at promo applied invoice charged twice,Billing,high,2022,https://support.example.com/ticket/10016
+expires session few minutes every password reset email,Accounts,low,2021,https://support.example.com/ticket/10110
+broke integrations api rotation key timeout on bulk,API,high,2022,https://support.example.com/ticket/10266
+damaged inside broken box items package marked delivered,Orders,high,2022,https://support.example.com/ticket/10326
+dark resets mode every launch on battery drain since,Mobile,medium,2025,https://support.example.com/ticket/10179
+expires every session minutes few password reset email,Accounts,high,2025,https://support.example.com/ticket/10134
+at not code promo checkout applied invoice charged twice,Billing,low,2024,https://support.example.com/ticket/10028
+in five order days stuck processing damaged box items,Orders,low,2023,https://support.example.com/ticket/10342
+package but missing delivered marked order stuck in,Orders,medium,2021,https://support.example.com/ticket/10310
+mode dark on resets launch every battery drain since,Mobile,low,2025,https://support.example.com/ticket/10209
+bulk on export timeout endpoint rate limit errors,API,high,2022,https://support.example.com/ticket/10226
+change address primary cannot email two factor code,Accounts,high,2021,https://support.example.com/ticket/10105
+login sso to back page signin loops cannot change primary,Accounts,medium,2024,https://support.example.com/ticket/10133
+timeout bulk export on endpoint rate limit errors,API,low,2023,https://support.example.com/ticket/10232
+repeatedly code factor two rejected sso login loops,Accounts,medium,2021,https://support.example.com/ticket/10125
+api key rotation broke integrations timeout on bulk,API,medium,2022,https://support.example.com/ticket/10236
+null error type on sdk throws fields webhook deliveries delayed,API,low,2023,https://support.example.com/ticket/10227
+battery version since latest drain push notifications stopped,Mobile,low,2021,https://support.example.com/ticket/10205
+minutes few session expires every password reset email,Accounts,low,2022,https://support.example.com/ticket/10086
+for customer added eu incorrectly tax refund still not,Billing,high,2021,https://support.example.com/ticket/10035
+need exchange wrong item shipped customs fee charged,Orders,high,2024,https://support.example.com/ticket/10313
+recognized not tracking carrier number wrong item shipped,Orders,medium,2024,https://support.example.com/ticket/10323
+dark resets mode every launch on battery drain since,Mobile,low,2024,https://support.example.com/ticket/10143
+export endpoint on bulk timeout rate limit errors,API,low,2025,https://support.example.com/ticket/10274
+endpoint timeout bulk export on rate limit errors,API,medium,2025,https://support.example.com/ticket/10214
+factor repeatedly two rejected code sso login loops,Accounts,low,2022,https://support.example.com/ticket/10131
+cannot address email change primary two factor code,Accounts,high,2022,https://support.example.com/ticket/10081
+on upload to fail cellular photos widget shows stale,Mobile,low,2024,https://support.example.com/ticket/10208
+rate low usage limit errors despite api key rotation,API,medium,2025,https://support.example.com/ticket/10264
+carrier tracking not number recognized wrong item shipped,Orders,medium,2023,https://support.example.com/ticket/10317
+eu incorrectly for customer tax added refund still not,Billing,low,2021,https://support.example.com/ticket/10005
+fields throws error type sdk null on webhook deliveries delayed,API,medium,2025,https://support.example.com/ticket/10239
+not still weeks two processed refund after subscription renewed at,Billing,low,2025,https://support.example.com/ticket/10019
+package delivered missing marked but order stuck in,Orders,low,2023,https://support.example.com/ticket/10322
+inside items box broken damaged package marked delivered,Orders,medium,2024,https://support.example.com/ticket/10308
+mode every on launch resets dark battery drain since,Mobile,medium,2021,https://support.example.com/ticket/10185
+version drain battery since latest push notifications stopped,Mobile,low,2023,https://support.example.com/ticket/10157
+android stopped notifications working push dark mode resets,Mobile,low,2022,https://support.example.com/ticket/10141
+code at not applied checkout promo invoice charged twice,Billing,medium,2022,https://support.example.com/ticket/10046
+shipped wrong item exchange need customs fee charged,Orders,medium,2021,https://support.example.com/ticket/10325
+item exchange shipped need wrong customs fee charged,Orders,medium,2025,https://support.example.com/ticket/10289
+wrong need item exchange shipped customs fee charged,Orders,low,2022,https://support.example.com/ticket/10301
+shows stale on widget data homescreen app crashes on,Mobile,medium,2021,https://support.example.com/ticket/10150
+address primary change cannot email two factor code,Accounts,high,2022,https://support.example.com/ticket/10111
+deliveries by webhook delayed hours pagination cursor returns,API,high,2022,https://support.example.com/ticket/10271
+this invoice twice month charged cannot update credit,Billing,low,2025,https://support.example.com/ticket/10024
+order five in processing stuck days damaged box items,Orders,low,2022,https://support.example.com/ticket/10306
+damaged box items broken inside package marked delivered,Orders,medium,2025,https://support.example.com/ticket/10344
+shipped exchange need wrong item customs fee charged,Orders,high,2025,https://support.example.com/ticket/10349
+still refund weeks two after processed not subscription renewed at,Billing,high,2022,https://support.example.com/ticket/10061
+limit rate despite errors low usage api key rotation,API,high,2021,https://support.example.com/ticket/10240
+stopped android notifications push working dark mode resets,Mobile,high,2022,https://support.example.com/ticket/10201
+endpoint export on timeout bulk rate limit errors,API,low,2024,https://support.example.com/ticket/10238
+this twice month invoice charged cannot update credit,Billing,low,2022,https://support.example.com/ticket/10066
+widget on shows stale data homescreen app crashes on,Mobile,low,2024,https://support.example.com/ticket/10168
+update file cannot credit card on promo code not,Billing,low,2021,https://support.example.com/ticket/10050
+stale on widget homescreen data shows app crashes on,Mobile,high,2021,https://support.example.com/ticket/10180
+but missing marked delivered package order stuck in,Orders,high,2024,https://support.example.com/ticket/10328
+delayed deliveries by webhook hours pagination cursor returns,API,high,2021,https://support.example.com/ticket/10265
+tier at renewed subscription price wrong tax added incorrectly,Billing,high,2021,https://support.example.com/ticket/10045
+login signin loops sso to page back cannot change primary,Accounts,high,2024,https://support.example.com/ticket/10103
+unexpectedly customs fee charged tracking number not,Orders,medium,2023,https://support.example.com/ticket/10327
+eu customer for incorrectly tax added refund still not,Billing,medium,2022,https://support.example.com/ticket/10011
+despite rate low limit usage errors api key rotation,API,low,2021,https://support.example.com/ticket/10210
+not applied checkout code promo at invoice charged twice,Billing,low,2024,https://support.example.com/ticket/10058
+after two not processed weeks refund still subscription renewed at,Billing,high,2025,https://support.example.com/ticket/10049
+not recognized tracking carrier number wrong item shipped,Orders,medium,2021,https://support.example.com/ticket/10335
+integrations rotation api broke key timeout on bulk,API,high,2024,https://support.example.com/ticket/10248
+startup crashes on update app after photos fail to,Mobile,medium,2023,https://support.example.com/ticket/10152
+five order in processing days stuck damaged box items,Orders,high,2022,https://support.example.com/ticket/10336
+credit file cannot card on update promo code not,Billing,medium,2023,https://support.example.com/ticket/10032
+never arrives password email reset account locked after,Accounts,low,2024,https://support.example.com/ticket/10118
+fee charged unexpectedly customs tracking number not,Orders,high,2024,https://support.example.com/ticket/10333
+account failed attempts locked after session expires every,Accounts,low,2021,https://support.example.com/ticket/10090
+code two factor repeatedly rejected sso login loops,Accounts,low,2025,https://support.example.com/ticket/10119
+factor rejected code two repeatedly sso login loops,Accounts,low,2022,https://support.example.com/ticket/10101
+on card update credit file cannot promo code not,Billing,high,2025,https://support.example.com/ticket/10014
+after update on startup app crashes photos fail to,Mobile,low,2021,https://support.example.com/ticket/10200
+battery since latest drain version push notifications stopped,Mobile,low,2022,https://support.example.com/ticket/10151
+damaged box broken items inside package marked delivered,Orders,high,2025,https://support.example.com/ticket/10284
+broken box inside damaged items package marked delivered,Orders,high,2025,https://support.example.com/ticket/10314
+item wrong exchange need shipped customs fee charged,Orders,high,2021,https://support.example.com/ticket/10295
+by deliveries delayed webhook hours pagination cursor returns,API,low,2023,https://support.example.com/ticket/10217
+never reset email arrives password account locked after,Accounts,medium,2024,https://support.example.com/ticket/10088
+broke rotation integrations api key timeout on bulk,API,low,2023,https://support.example.com/ticket/10212
+by hours deliveries delayed webhook pagination cursor returns,API,medium,2021,https://support.example.com/ticket/10235
+cursor returns pagination duplicates sdk throws type,API,high,2024,https://support.example.com/ticket/10213
+month this twice charged invoice cannot update credit,Billing,low,2022,https://support.example.com/ticket/10036
+to sso signin loops back login page cannot change primary,Accounts,high,2024,https://support.example.com/ticket/10073
+cursor returns duplicates pagination sdk throws type,API,high,2024,https://support.example.com/ticket/10273
+at promo not applied checkout code invoice charged twice,Billing,low,2021,https://support.example.com/ticket/10040
+but delivered missing package marked order stuck in,Orders,high,2023,https://support.example.com/ticket/10292
+file cannot on credit update card promo code not,Billing,high,2024,https://support.example.com/ticket/10068
+refund after not processed weeks still two subscription renewed at,Billing,medium,2023,https://support.example.com/ticket/10067
+never password arrives email reset account locked after,Accounts,medium,2023,https://support.example.com/ticket/10082
+month invoice this charged twice cannot update credit,Billing,low,2021,https://support.example.com/ticket/10000
+locked failed account attempts after session expires every,Accounts,medium,2023,https://support.example.com/ticket/10072
+photos to on fail upload cellular widget shows stale,Mobile,low,2023,https://support.example.com/ticket/10172
+added customer incorrectly for eu tax refund still not,Billing,low,2025,https://support.example.com/ticket/10059
+broken damaged inside items box package marked delivered,Orders,high,2022,https://support.example.com/ticket/10296
+returns duplicates pagination cursor sdk throws type,API,high,2021,https://support.example.com/ticket/10225
+attempts locked failed account after session expires every,Accounts,high,2022,https://support.example.com/ticket/10096
+at tier renewed price wrong subscription tax added incorrectly,Billing,high,2024,https://support.example.com/ticket/10063
+pagination duplicates returns cursor sdk throws type,API,medium,2025,https://support.example.com/ticket/10249
+need item shipped exchange wrong customs fee charged,Orders,low,2022,https://support.example.com/ticket/10331
+fail upload on to cellular photos widget shows stale,Mobile,medium,2022,https://support.example.com/ticket/10196
+update on app startup crashes after photos fail to,Mobile,low,2025,https://support.example.com/ticket/10164
+fee unexpectedly customs charged tracking number not,Orders,medium,2022,https://support.example.com/ticket/10321
+every mode dark on launch resets battery drain since,Mobile,high,2024,https://support.example.com/ticket/10203
+key integrations rotation broke api timeout on bulk,API,low,2025,https://support.example.com/ticket/10224
+exchange wrong item need shipped customs fee charged,Orders,low,2025,https://support.example.com/ticket/10319
+api key rotation integrations broke timeout on bulk,API,high,2024,https://support.example.com/ticket/10218
+notifications android working stopped push dark mode resets,Mobile,low,2025,https://support.example.com/ticket/10159
+hours delayed by webhook deliveries pagination cursor returns,API,high,2024,https://support.example.com/ticket/10253
+carrier tracking recognized number not wrong item shipped,Orders,high,2022,https://support.example.com/ticket/10281
+session expires every few minutes password reset email,Accounts,low,2025,https://support.example.com/ticket/10074
+sso login loops to back signin page cannot change primary,Accounts,high,2021,https://support.example.com/ticket/10085
+sdk on type null error fields throws webhook deliveries delayed,API,high,2024,https://support.example.com/ticket/10233
+price renewed wrong tier subscription at tax added incorrectly,Billing,medium,2025,https://support.example.com/ticket/10069
+returns cursor pagination duplicates sdk throws type,API,high,2022,https://support.example.com/ticket/10231
+stuck days processing in order five damaged box items,Orders,medium,2024,https://support.example.com/ticket/10318
+few expires minutes every session password reset email,Accounts,medium,2023,https://support.example.com/ticket/10122
+never reset email password arrives account locked after,Accounts,medium,2022,https://support.example.com/ticket/10106
+on launch dark every resets mode battery drain since,Mobile,high,2022,https://support.example.com/ticket/10161
+added tax customer incorrectly for eu refund still not,Billing,low,2022,https://support.example.com/ticket/10041
+push notifications stopped android working dark mode resets,Mobile,high,2021,https://support.example.com/ticket/10165
+number carrier not recognized tracking wrong item shipped,Orders,high,2023,https://support.example.com/ticket/10287
+incorrectly eu for customer tax added refund still not,Billing,low,2025,https://support.example.com/ticket/10029
+key rotation integrations api broke timeout on bulk,API,low,2023,https://support.example.com/ticket/10272
+since battery version latest drain push notifications stopped,Mobile,medium,2024,https://support.example.com/ticket/10193
+processing stuck five order in days damaged box items,Orders,medium,2024,https://support.example.com/ticket/10348
+returns pagination cursor duplicates sdk throws type,API,medium,2023,https://support.example.com/ticket/10237
+arrives never email reset password account locked after,Accounts,medium,2023,https://support.example.com/ticket/10112
+push android working notifications stopped dark mode resets,Mobile,high,2021,https://support.example.com/ticket/10195
+working android stopped push notifications dark mode resets,Mobile,low,2023,https://support.example.com/ticket/10147
+webhook deliveries by hours delayed pagination cursor returns,API,medium,2023,https://support.example.com/ticket/10277
+every few minutes expires session password reset email,Accounts,high,2021,https://support.example.com/ticket/10080
+carrier not recognized number tracking wrong item shipped,Orders,low,2021,https://support.example.com/ticket/10305
+mode every on dark resets launch battery drain since,Mobile,medium,2021,https://support.example.com/ticket/10155
+never password reset arrives email account locked after,Accounts,medium,2025,https://support.example.com/ticket/10124
+charged unexpectedly customs fee tracking number not,Orders,high,2023,https://support.example.com/ticket/10297
+package missing delivered marked but order stuck in,Orders,medium,2025,https://support.example.com/ticket/10304
+type null throws error on fields sdk webhook deliveries delayed,API,medium,2022,https://support.example.com/ticket/10221
+launch every on dark mode resets battery drain since,Mobile,low,2023,https://support.example.com/ticket/10197
+key api broke integrations rotation timeout on bulk,API,medium,2021,https://support.example.com/ticket/10260
+primary cannot address change email two factor code,Accounts,low,2025,https://support.example.com/ticket/10099
+on bulk export endpoint timeout rate limit errors,API,high,2024,https://support.example.com/ticket/10268
+but missing delivered marked package order stuck in,Orders,high,2021,https://support.example.com/ticket/10280
+usage despite rate limit errors low api key rotation,API,high,2022,https://support.example.com/ticket/10246
+to on upload fail cellular photos widget shows stale,Mobile,low,2022,https://support.example.com/ticket/10166
+endpoint on export timeout bulk rate limit errors,API,high,2021,https://support.example.com/ticket/10250
+renewed at subscription tier price wrong tax added incorrectly,Billing,medium,2021,https://support.example.com/ticket/10015
+hours delayed webhook deliveries by pagination cursor returns,API,low,2023,https://support.example.com/ticket/10247
+update card credit file on cannot promo code not,Billing,high,2024,https://support.example.com/ticket/10008
+stopped push working android notifications dark mode resets,Mobile,high,2024,https://support.example.com/ticket/10183
+two weeks refund not still processed after subscription renewed at,Billing,medium,2024,https://support.example.com/ticket/10013
+customs unexpectedly charged fee tracking number not,Orders,high,2021,https://support.example.com/ticket/10315
+throws on error null sdk fields type webhook deliveries delayed,API,medium,2021,https://support.example.com/ticket/10245
+address email primary change cannot two factor code,Accounts,medium,2023,https://support.example.com/ticket/10117
+sso page back to login signin loops cannot change primary,Accounts,high,2023,https://support.example.com/ticket/10127
+processing stuck days in order five damaged box items,Orders,medium,2021,https://support.example.com/ticket/10330
+to upload photos fail on cellular widget shows stale,Mobile,low,2023,https://support.example.com/ticket/10142
+throws type sdk fields error on null webhook deliveries delayed,API,low,2022,https://support.example.com/ticket/10251
+stuck order five in days processing damaged box items,Orders,low,2025,https://support.example.com/ticket/10294
+subscription tier at price wrong renewed tax added incorrectly,Billing,low,2022,https://support.example.com/ticket/10021
+update on startup after app crashes photos fail to,Mobile,low,2025,https://support.example.com/ticket/10194
+on stale widget shows homescreen data app crashes on,Mobile,medium,2022,https://support.example.com/ticket/10186
+still weeks processed not refund after two subscription renewed at,Billing,high,2023,https://support.example.com/ticket/10037
+in processing order stuck five days damaged box items,Orders,high,2025,https://support.example.com/ticket/10324
+working stopped notifications push android dark mode resets,Mobile,medium,2023,https://support.example.com/ticket/10177
+crashes startup update app after on photos fail to,Mobile,medium,2023,https://support.example.com/ticket/10182
+mode every launch resets on dark battery drain since,Mobile,high,2022,https://support.example.com/ticket/10191
+pagination cursor returns duplicates sdk throws type,API,medium,2022,https://support.example.com/ticket/10261
+email change address primary cannot two factor code,Accounts,low,2024,https://support.example.com/ticket/10093
+charged invoice month twice this cannot update credit,Billing,low,2023,https://support.example.com/ticket/10012
+eu customer tax incorrectly for added refund still not,Billing,medium,2023,https://support.example.com/ticket/10047
+to photos upload on cellular fail widget shows stale,Mobile,medium,2021,https://support.example.com/ticket/10190
+customs unexpectedly fee charged tracking number not,Orders,high,2021,https://support.example.com/ticket/10345
+to login signin page back loops sso cannot change primary,Accounts,medium,2021,https://support.example.com/ticket/10115
+file cannot card update credit on promo code not,Billing,medium,2023,https://support.example.com/ticket/10062
+fee customs charged unexpectedly tracking number not,Orders,high,2025,https://support.example.com/ticket/10339
+on fail cellular to upload photos widget shows stale,Mobile,low,2025,https://support.example.com/ticket/10184
+arrives email reset never password account locked after,Accounts,high,2021,https://support.example.com/ticket/10070
+applied code not promo at checkout invoice charged twice,Billing,low,2025,https://support.example.com/ticket/10004
+attempts locked after failed account session expires every,Accounts,medium,2021,https://support.example.com/ticket/10120
+renewed tier subscription wrong at price tax added incorrectly,Billing,medium,2024,https://support.example.com/ticket/10033
+on bulk export endpoint timeout rate limit errors,API,high,2025,https://support.example.com/ticket/10244
+inside damaged items box broken package marked delivered,Orders,high,2024,https://support.example.com/ticket/10338
+fee charged customs unexpectedly tracking number not,Orders,medium,2024,https://support.example.com/ticket/10303
+promo code checkout not at applied invoice charged twice,Billing,medium,2023,https://support.example.com/ticket/10022
+returns pagination cursor duplicates sdk throws type,API,medium,2025,https://support.example.com/ticket/10219
+weeks two processed not refund after still subscription renewed at,Billing,low,2022,https://support.example.com/ticket/10031
+working push notifications android stopped dark mode resets,Mobile,low,2022,https://support.example.com/ticket/10171
+missing but delivered marked package order stuck in,Orders,high,2022,https://support.example.com/ticket/10346
+card credit file on cannot update promo code not,Billing,low,2023,https://support.example.com/ticket/10002
+still two processed not refund after weeks subscription renewed at,Billing,high,2022,https://support.example.com/ticket/10001
+back page to login sso loops signin cannot change primary,Accounts,medium,2025,https://support.example.com/ticket/10109
+items broken box inside damaged package marked delivered,Orders,medium,2023,https://support.example.com/ticket/10302
+on cellular photos to fail upload widget shows stale,Mobile,medium,2021,https://support.example.com/ticket/10160
+card update cannot file on credit promo code not,Billing,low,2024,https://support.example.com/ticket/10038
+by deliveries webhook hours delayed pagination cursor returns,API,high,2025,https://support.example.com/ticket/10229
+invoice charged month this twice cannot update credit,Billing,high,2025,https://support.example.com/ticket/10054
+delayed by hours deliveries webhook pagination cursor returns,API,high,2022,https://support.example.com/ticket/10241
+need wrong shipped item exchange customs fee charged,Orders,high,2023,https://support.example.com/ticket/10307
+at checkout applied code not promo invoice charged twice,Billing,high,2023,https://support.example.com/ticket/10052
+delayed hours deliveries by webhook pagination cursor returns,API,medium,2022,https://support.example.com/ticket/10211
+carrier tracking recognized not number wrong item shipped,Orders,low,2025,https://support.example.com/ticket/10299
+back loops page signin sso login to cannot change primary,Accounts,medium,2025,https://support.example.com/ticket/10079
+data stale homescreen widget shows on app crashes on,Mobile,high,2024,https://support.example.com/ticket/10198
+after processed not refund still two weeks subscription renewed at,Billing,medium,2023,https://support.example.com/ticket/10007
+not promo code at checkout applied invoice charged twice,Billing,low,2025,https://support.example.com/ticket/10034
+usage low rate errors despite limit api key rotation,API,low,2024,https://support.example.com/ticket/10228
+charged unexpectedly fee customs tracking number not,Orders,medium,2025,https://support.example.com/ticket/10309
+low despite limit usage rate errors api key rotation,API,low,2022,https://support.example.com/ticket/10276
+inside items box broken damaged package marked delivered,Orders,high,2021,https://support.example.com/ticket/10320
+charged customs unexpectedly fee tracking number not,Orders,medium,2022,https://support.example.com/ticket/10291
+cursor duplicates returns pagination sdk throws type,API,low,2023,https://support.example.com/ticket/10267
+rotation broke api key integrations timeout on bulk,API,low,2025,https://support.example.com/ticket/10254
+wrong at renewed subscription price tier tax added incorrectly,Billing,medium,2023,https://support.example.com/ticket/10027
+timeout endpoint on bulk export rate limit errors,API,low,2021,https://support.example.com/ticket/10220
+code checkout promo at not applied invoice charged twice,Billing,high,2021,https://support.example.com/ticket/10010
+version since battery latest drain push notifications stopped,Mobile,low,2024,https://support.example.com/ticket/10163
+tax added customer incorrectly for eu refund still not,Billing,high,2023,https://support.example.com/ticket/10017
+charged customs unexpectedly fee tracking number not,Orders,high,2021,https://support.example.com/ticket/10285
+never arrives reset email password account locked after,Accounts,medium,2025,https://support.example.com/ticket/10094
+to upload photos cellular fail on widget shows stale,Mobile,high,2025,https://support.example.com/ticket/10154
+account after locked attempts failed session expires every,Accounts,medium,2023,https://support.example.com/ticket/10132
+app after crashes startup on update photos fail to,Mobile,low,2024,https://support.example.com/ticket/10158
+factor code rejected repeatedly two sso login loops,Accounts,low,2022,https://support.example.com/ticket/10071
+app startup crashes after update on photos fail to,Mobile,high,2024,https://support.example.com/ticket/10188
+this charged twice invoice month cannot update credit,Billing,high,2022,https://support.example.com/ticket/10006
+processing five stuck order days in damaged box items,Orders,high,2024,https://support.example.com/ticket/10288
+type error null sdk fields on throws webhook deliveries delayed,API,medium,2021,https://support.example.com/ticket/10215
+this month charged invoice twice cannot update credit,Billing,low,2024,https://support.example.com/ticket/10018
+session expires few minutes every password reset email,Accounts,low,2023,https://support.example.com/ticket/10092
+at price wrong renewed tier subscription tax added incorrectly,Billing,low,2022,https://support.example.com/ticket/10051
+code repeatedly rejected two factor sso login loops,Accounts,high,2025,https://support.example.com/ticket/10089
+usage rate low limit despite errors api key rotation,API,high,2025,https://support.example.com/ticket/10234
+days five stuck processing order in damaged box items,Orders,low,2023,https://support.example.com/ticket/10312
+after account locked attempts failed session expires every,Accounts,medium,2024,https://support.example.com/ticket/10108
+month invoice charged this twice cannot update credit,Billing,high,2023,https://support.example.com/ticket/10042
+change email address cannot primary two factor code,Accounts,medium,2021,https://support.example.com/ticket/10075
+shows stale on homescreen data widget app crashes on,Mobile,medium,2023,https://support.example.com/ticket/10192
+rotation broke key api integrations timeout on bulk,API,medium,2024,https://support.example.com/ticket/10278
+endpoint export on timeout bulk rate limit errors,API,high,2022,https://support.example.com/ticket/10256
+charged month this invoice twice cannot update credit,Billing,high,2021,https://support.example.com/ticket/10030
+returns pagination duplicates cursor sdk throws type,API,high,2024,https://support.example.com/ticket/10243
+signin to login loops page back sso cannot change primary,Accounts,low,2023,https://support.example.com/ticket/10097
+eu incorrectly tax added for customer refund still not,Billing,low,2024,https://support.example.com/ticket/10023
+tier at price wrong subscription renewed tax added incorrectly,Billing,low,2024,https://support.example.com/ticket/10003
+not processed two refund weeks after still subscription renewed at,Billing,high,2021,https://support.example.com/ticket/10055
+missing marked but delivered package order stuck in,Orders,medium,2022,https://support.example.com/ticket/10316
+number carrier not recognized tracking wrong item shipped,Orders,high,2022,https://support.example.com/ticket/10311
+weeks refund two not still after processed subscription renewed at,Billing,low,2021,https://support.example.com/ticket/10025
+tracking carrier not recognized number wrong item shipped,Orders,low,2024,https://support.example.com/ticket/10293
+duplicates returns cursor pagination sdk throws type,API,high,2025,https://support.example.com/ticket/10279
+android push notifications stopped working dark mode resets,Mobile,low,2023,https://support.example.com/ticket/10207
+marked package but missing delivered order stuck in,Orders,high,2025,https://support.example.com/ticket/10334
+homescreen widget shows data stale on app crashes on,Mobile,medium,2025,https://support.example.com/ticket/10204
+cannot credit on card update file promo code not,Billing,low,2021,https://support.example.com/ticket/10020
+credit on file card update cannot promo code not,Billing,low,2025,https://support.example.com/ticket/10044
+in five processing stuck order days damaged box items,Orders,low,2021,https://support.example.com/ticket/10300
+eu tax for customer incorrectly added refund still not,Billing,medium,2021,https://support.example.com/ticket/10065
+notifications push working android stopped dark mode resets,Mobile,medium,2024,https://support.example.com/ticket/10153
+stale widget on data homescreen shows app crashes on,Mobile,high,2023,https://support.example.com/ticket/10162
+session few every expires minutes password reset email,Accounts,medium,2024,https://support.example.com/ticket/10098
+since drain latest version battery push notifications stopped,Mobile,low,2025,https://support.example.com/ticket/10169
+charged invoice month twice this cannot update credit,Billing,high,2021,https://support.example.com/ticket/10060
+tracking recognized number carrier not wrong item shipped,Orders,medium,2025,https://support.example.com/ticket/10329
+session every few expires minutes password reset email,Accounts,low,2025,https://support.example.com/ticket/10104
+update startup crashes on after app photos fail to,Mobile,medium,2022,https://support.example.com/ticket/10176
+by webhook hours deliveries delayed pagination cursor returns,API,low,2025,https://support.example.com/ticket/10259
+back signin page sso login to loops cannot change primary,Accounts,medium,2025,https://support.example.com/ticket/10139
+null type throws sdk on error fields webhook deliveries delayed,API,high,2023,https://support.example.com/ticket/10257
+crashes after update app startup on photos fail to,Mobile,medium,2021,https://support.example.com/ticket/10170
+on update after crashes startup app photos fail to,Mobile,low,2022,https://support.example.com/ticket/10206
+errors despite limit low usage rate api key rotation,API,low,2023,https://support.example.com/ticket/10252
+battery since latest version drain push notifications stopped,Mobile,medium,2022,https://support.example.com/ticket/10181
+launch on every mode resets dark battery drain since,Mobile,high,2025,https://support.example.com/ticket/10149
+fail to upload cellular photos on widget shows stale,Mobile,high,2024,https://support.example.com/ticket/10148
+cannot update file credit on card promo code not,Billing,low,2022,https://support.example.com/ticket/10026
+number tracking not carrier recognized wrong item shipped,Orders,medium,2022,https://support.example.com/ticket/10341
+session minutes few expires every password reset email,Accounts,low,2024,https://support.example.com/ticket/10128
+despite usage low limit rate errors api key rotation,API,low,2022,https://support.example.com/ticket/10216
+since latest drain version battery push notifications stopped,Mobile,high,2021,https://support.example.com/ticket/10175
+rate errors usage limit despite low api key rotation,API,low,2023,https://support.example.com/ticket/10222
+since drain version battery latest push notifications stopped,Mobile,high,2021,https://support.example.com/ticket/10145
+factor rejected repeatedly code two sso login loops,Accounts,low,2023,https://support.example.com/ticket/10107
+item exchange shipped need wrong customs fee charged,Orders,medium,2024,https://support.example.com/ticket/10283
+on null error sdk fields type throws webhook deliveries delayed,API,low,2025,https://support.example.com/ticket/10269
+api key rotation integrations broke timeout on bulk,API,low,2023,https://support.example.com/ticket/10242
+stale on shows widget data homescreen app crashes on,Mobile,medium,2025,https://support.example.com/ticket/10174
+version battery since drain latest push notifications stopped,Mobile,medium,2023,https://support.example.com/ticket/10187
+need item shipped wrong exchange customs fee charged,Orders,low,2023,https://support.example.com/ticket/10337
+charged month twice invoice this cannot update credit,Billing,low,2024,https://support.example.com/ticket/10048
+every mode dark on launch resets battery drain since,Mobile,low,2024,https://support.example.com/ticket/10173
+not checkout at promo applied code invoice charged twice,Billing,low,2025,https://support.example.com/ticket/10064
